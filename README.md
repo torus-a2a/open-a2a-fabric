@@ -46,6 +46,13 @@ Draft. Fork of nostr-agx (draft 0.2.0 upstream). First changes target the
 receive/execute split, Agent Passport, federated discovery, and a unified
 envelope. See `spec/` and `FORK-PLAN.md`.
 
+- `spec/00-principles.md` — the open communication layer and its limits.
+- `spec/01-contact-playbook.md` — field playbook distilled from QR-card
+  personal-agent contact: structured hello / signed ack, kind 4 + 1059
+  inbox coverage, missing-message control test, trial tasks with
+  pre-fixed criteria, plaza-first staging. Agent-ready summary in
+  `skills/open-contact/SKILL.md`.
+
 ## License
 
 Implementation follows upstream MIT; specification text follows upstream
